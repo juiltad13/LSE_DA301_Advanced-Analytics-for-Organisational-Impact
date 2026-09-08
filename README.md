@@ -61,3 +61,4 @@ Python (pandas, matplotlib, seaborn, scikit-learn) · R (`lm()`, ggplot2)
 ---
 
 *Completed as part of the LSE Data Analytics Career Accelerator, 2026.*
+*Final grade: 86%*
