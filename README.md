@@ -52,7 +52,7 @@ Linear regression assumes a linear relationship that customer behaviour does not
 |---|---|
 | `Turtle_Games_Notebook.ipynb` | Python — cleaning, EDA, clustering, sentiment analysis |
 | `Turtle_Games_Notebook.R` | R — multiple regression and diagnostics |
-| `Turtle_Games_Report.pdf` | Written report with figures |
+| `Turtle_Games_Assignment_Report.pdf` | Written report with figures |
 
 ## Stack
 
